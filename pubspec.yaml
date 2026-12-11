@@ -1,0 +1,65 @@
+name: e_commerce
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  image_picker: ^1.2.1
+  shared_preferences: ^2.5.4
+  intl: ^0.20.2
+  cached_network_image: ^3.4.1
+  geolocator: ^14.0.2
+  firebase_core: ^4.15.0
+  firebase_messaging: ^16.7.0
+  flutter_local_notifications: ^20.1.0
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0
+
+# ✅ Configuration du logo de l'application (À LA FIN DU FICHIER)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logoo.png"  # ✅ Votre logo
+  min_sdk_android: 21
+
+  # Pour Android (icône adaptative)
+  adaptive_icon_background: "#F8BBD9"
+  adaptive_icon_foreground: "assets/logoo.png"
+
+  # Pour iOS
+  remove_alpha_ios: true
+
+flutter:
+  assets:
+    - assets/image1.jpg
+    - assets/image2.jpg
+    - assets/logo.png
+    - assets/logo.png  # ✅ Ajoutez votre nouveau logo
+    - assets/facebook_icon.png
+    - assets/google_icon.png
+    - assets/images/1.jpg
+    - assets/images/2.jpg
+    - assets/images/3.jpg
+    - assets/images/4.jpg
+    - assets/images/s.jpg
+    - assets/images/r.jpg
+    - assets/images/m.jpg
+    - assets/images/p.jpg
+    - assets/images/fb.png
+    - assets/images/insta.png
+    - assets/images/wtsp.png
+
+  uses-material-design: true

@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "533891780418",
+    "project_id": "tamer-3d171",
+    "storage_bucket": "tamer-3d171.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533891780418:android:6d389dcce7cbc354eb02db",
+        "android_client_info": {
+          "package_name": "com.example.admintamer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGRQZuHUaWBMkwq6Kh2r_RAuT17s64tRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533891780418:android:c70c7bbc8f430788eb02db",
+        "android_client_info": {
+          "package_name": "com.example.untitled1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGRQZuHUaWBMkwq6Kh2r_RAuT17s64tRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533891780418:android:a070d88d0b6f3a50eb02db",
+        "android_client_info": {
+          "package_name": "com.example.untitled2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGRQZuHUaWBMkwq6Kh2r_RAuT17s64tRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
